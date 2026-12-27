@@ -1,5 +1,5 @@
 ---
-name: write_report
+name: write-report
 description: "Write a concise, collaborator-friendly report of the analysis performed in the current workspace. Use when users need to summarize results for non-computational collaborators, PIs, or clinicians."
 ---
 

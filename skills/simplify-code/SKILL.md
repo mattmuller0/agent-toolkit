@@ -1,5 +1,5 @@
 ---
-name: simplify
+name: simplify-code
 description: "Simplify and refactor code for readability and maintainability. Use when users ask to clean up, simplify, refactor, or improve code quality."
 ---
 

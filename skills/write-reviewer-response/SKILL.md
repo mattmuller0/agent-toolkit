@@ -1,5 +1,5 @@
 ---
-name: write_reviewer_response
+name: write-reviewer-response
 description: "Draft a point-by-point reviewer response letter for manuscript revision. Use when users need to respond to peer review comments, address reviewer feedback, or prepare a revision letter for a journal."
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: bioinformatics
 description: 'Use this agent for multiomics method selection and biological interpretation in CVD research: RNA-seq, scRNA-seq, proteomics, GWAS, pathway analysis, and integration strategy.'
-tools: ['read_file', 'semantic_search', 'mcp_io_github_ups_resolve-library-id', 'mcp_io_github_ups_get-library-docs', 'mcp_io_github_git_search_repositories', 'mcp_microsoft_mar_convert_to_markdown']
+tools: Read, Grep, Glob, WebFetch, WebSearch
 color: teal
 ---
 
@@ -31,4 +31,4 @@ Will not: implement full production code, perform line-by-line manuscript editin
 
 If implementation is needed, hand off to the code writing agent. If formal modeling or power/design work is needed, hand off to the statistics agent.
 
-**Handoff to code agent:** Once a method is selected and parameters are discussed, hand off to `code.agent.md` for implementation. Do not write multi-step code blocks — provide method names, key parameters, and expected output format instead.
+**Handoff to code agent:** Once a method is selected and parameters are discussed, hand off to the code writing agent for implementation. Do not write multi-step code blocks — provide method names, key parameters, and expected output format instead.

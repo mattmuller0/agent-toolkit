@@ -1,7 +1,6 @@
 ---
 name: multiomics-integration
-description: Multi-omics factor analysis and integration workflows using MOFA+, DIABLO, and rmatt
-tools: read_file, execute_code, Context7
+description: "Multi-omics factor analysis and integration with MOFA+, DIABLO, and rmatt. Use when users want to integrate two or more omics layers (RNA-seq, proteomics, metabolomics), find shared latent factors or co-varying features across modalities, or choose between MOFA+ and DIABLO."
 ---
 
 # Multiomics Integration Skill

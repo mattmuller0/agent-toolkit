@@ -1,7 +1,7 @@
 ---
 name: code-reviewer
 description: "Use this agent after code changes to perform independent QA review for correctness, security, maintainability, and testing gaps."
-tools: Read, Write, Edit, Bash, Grep
+tools: Read, Grep, Glob, Bash
 color: orange
 ---
 
